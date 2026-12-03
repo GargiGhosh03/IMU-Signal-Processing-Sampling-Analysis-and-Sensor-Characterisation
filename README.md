@@ -1,0 +1,1 @@
+I compared the raw and filtered signals to evaluate how the low-pass Butterworth filter affected the sensor measurements. I wanted to reduce high-frequency noise while retaining the main motion patterns
