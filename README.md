@@ -152,62 +152,7 @@ The analysis covers:
 
 These visualisations help assess sensor stability, measurement variability, and the effects of signal processing.
 
-## Technologies and Libraries
-
-The project uses Python and scientific computing libraries.
-
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| NumPy | Numerical computations |
-| Pandas | Dataset loading and manipulation |
-| Matplotlib | Data visualisation |
-| SciPy | Digital filtering and signal processing |
-| Jupyter Notebook | Interactive analysis |
-
-## Project Workflow
-
-```text
-          IMU CSV Datasets
-                  |
-                  v
-             Data Loading
-                  |
-                  v
-          Timestamp Analysis
-                  |
-                  v
-          Data Quality Checks
-                  |
-                  v
-          Signal Visualisation
-                  |
-                  v
-       Static / Dynamic Analysis
-                  |
-                  v
-        Magnitude & Bias Analysis
-                  |
-                  v
-           Noise Analysis
-                  |
-                  v
-          Butterworth Filtering
-                  |
-                  v
-             Resampling
-             /        \
-            v          v
-         120 Hz      60 Hz
-            \          /
-             v        v
-          Comparative Analysis
-                  |
-                  v
-           Results & Report
-```
-
-## Expected Deliverables
+## Deliverables
 
 The project deliverables include:
 
